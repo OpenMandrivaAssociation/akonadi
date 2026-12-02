@@ -8,10 +8,10 @@
 Summary:	An extensible cross-desktop storage service for PIM
 Name:		akonadi
 Version:	26.08.3
-Release:	1
+Release:	2
 License:	LGPLv2+
 Group:		Networking/WWW
-Url:		https://pim.kde.org/akonadi/
+Url:		https://invent.kde.org/pim/akonadi
 %if 0%{?git:1}
 Source0:	https://invent.kde.org/pim/akonadi/-/archive/%{gitbranch}/akonadi-%{gitbranchd}.tar.bz2
 %else
